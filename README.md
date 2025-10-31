@@ -1,46 +1,86 @@
-# Getting Started with Create React App
+# JS Conf Mexico 2024 - Interactive Agenda
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+🦎 **Día de los Muertos Edition** 💀
 
-## Available Scripts
+An interactive agenda application for JavaScript Conference Mexico, featuring a Day of the Dead theme with axolotls and traditional papel picado styling.
 
-In the project directory, you can run:
+## Features
 
-### `npm start`
+- **Interactive Event Selection**: Click on event cards to add them to your personal agenda
+- **Two-Day Schedule**: Thursday and Friday with different events
+- **Dual Stage Support**: Stage A and Stage B with simultaneous events
+- **Conflict Detection**: Automatically detects scheduling conflicts when you select overlapping events
+- **Calendar Export**: Export your personalized agenda to your calendar app (.ics format)
+- **Day of the Dead Theme**: Beautiful Mexican-inspired design with vibrant colors
+- **Responsive Design**: Works on desktop and mobile devices
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+## Event Types
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+- 🎤 **Talks**: Technical presentations and keynotes
+- 🛠️ **Workshops**: Hands-on learning sessions
+- 🍽️ **Lunch**: Networking breaks with traditional Mexican cuisine
+- ☕ **Breaks**: Coffee and networking opportunities
 
-### `npm test`
+## How to Use
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+1. **Select Your Day**: Choose between Thursday (Día 1) or Friday (Día 2)
+2. **Browse Events**: View events for both Stage A and Stage B
+3. **Build Your Agenda**: Click on event cards to select them
+4. **Check for Conflicts**: The sidebar will warn you about scheduling conflicts
+5. **Export to Calendar**: Download your personalized agenda as an .ics file
 
-### `npm run build`
+## Technical Stack
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- **React 18** with TypeScript
+- **CSS3** with custom properties and animations
+- **Calendar Export** functionality with .ics file generation
+- **Responsive Grid Layout**
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Getting Started
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```bash
+# Install dependencies
+npm install
 
-### `npm run eject`
+# Start development server
+npm start
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+# Build for production
+npm run build
+```
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Mock Data
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+The app currently uses mock data with realistic JavaScript conference events including:
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+- React Server Components
+- Node.js Scalability
+- TypeScript Workshops
+- Modern CSS Techniques
+- Web Performance
+- GraphQL in Production
+- AI and JavaScript
+- Micro-frontends
+- WebAssembly
+- And many more!
 
-## Learn More
+## Theme Elements
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- **Colors**: Vibrant oranges, pinks, purples, and teals inspired by Day of the Dead celebrations
+- **Papel Picado**: Decorative banner pattern in the header
+- **Axolotls**: Cute animated axolotl emojis throughout the interface
+- **Mexican Typography**: Bold, festive styling with shadows and gradients
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## Future Enhancements
+
+- Real-time updates
+- User authentication
+- Social sharing
+- Speaker profiles
+- Interactive maps
+- Push notifications
+- Multi-language support
+
+---
+
+¡Viva México! 🇲🇽 Built with ❤️ for the JavaScript community

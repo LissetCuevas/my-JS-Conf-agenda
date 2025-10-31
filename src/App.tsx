@@ -1,24 +1,20 @@
 import React from 'react';
-import logo from './logo.svg';
 import './App.css';
+import AgendaView from './components/AgendaView';
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
+      <header className="header">
+        <h1>
+          💀 JS Conf Mexico 2024 💀
+        </h1>
         <p>
-          Edit <code>src/App.tsx</code> and save to reload.
+          💀 Día de los Muertos Edition 💀 | Crea tu agenda personalizada
         </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
       </header>
+      
+      <AgendaView />
     </div>
   );
 }
